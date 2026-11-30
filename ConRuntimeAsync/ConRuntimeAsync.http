@@ -1,0 +1,11 @@
+@ConRuntimeAsync_HostAddress = http://localhost:5075
+
+GET {{ConRuntimeAsync_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ConRuntimeAsync_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

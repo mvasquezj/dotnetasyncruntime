@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConRuntimeAsync/ConRuntimeAsync.csproj" />
+  <Project Path="SinRuntimeAsync/SinRuntimeAsync.csproj" />
+</Solution>

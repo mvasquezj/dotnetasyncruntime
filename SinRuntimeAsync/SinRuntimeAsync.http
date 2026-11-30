@@ -1,0 +1,11 @@
+@SinRuntimeAsync_HostAddress = http://localhost:5289
+
+GET {{SinRuntimeAsync_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{SinRuntimeAsync_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
